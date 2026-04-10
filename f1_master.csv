@@ -1,0 +1,441 @@
+round,race_date,track,circuit_name,circuit_id,country,city,length_km,opened,latitude,longitude,driver,driver_id,driver_no,team,starting_grid,position,points,laps,time_retired,status,finished,set_fastest_lap,fastest_lap_time
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,25,57,1:33:56.736,Finished,True,No,1:36.236
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,2,2,18,57,+11.987,Finished,True,No,1:36.344
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,5,3,15,57,+38.637,Finished,True,No,1:36.156
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Carlos Sainz,sainz,55,Ferrari,4,4,12,57,+48.052,Finished,True,No,1:37.130
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Lewis Hamilton,hamilton,44,Mercedes,7,5,10,57,+50.977,Finished,True,No,1:36.546
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,8,6,8,57,+54.502,Finished,True,No,1:36.546
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,George Russell,russell,63,Mercedes,6,7,6,57,+55.873,Finished,True,No,1:37.221
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,12,8,4,57,+72.647,Finished,True,No,1:37.379
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Pierre Gasly,gasly,10,Alpine Renault,20,9,2,57,+73.753,Finished,True,No,1:35.068
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Alexander Albon,albon,23,Williams Mercedes,15,10,1,57,+89.774,Finished,True,No,1:37.144
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,14,11,0,57,+90.870,Finished,True,No,1:36.637
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Logan Sargeant,sargeant,2,Williams Mercedes,16,12,0,56,+1 lap,Lapped,False,No,1:36.037
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,17,13,0,56,+1 lap,Lapped,False,No,1:36.471
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,19,14,0,56,+1 lap,Lapped,False,No,1:37.709
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,10,15,0,56,+1 lap,Lapped,False,No,1:36.616
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,13,16,0,56,+1 lap,Lapped,False,Yes,1:33.996
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Lando Norris,norris,4,McLaren Mercedes,11,17,0,55,+2 laps,Lapped,False,No,1:35.822
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Esteban Ocon,ocon,31,Alpine Renault,9,-1,0,41,DNF,Retired,False,No,1:36.797
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Charles Leclerc,leclerc,16,Ferrari,3,-1,0,39,DNF,Retired,False,No,1:37.170
+1,2023-03-05,Bahrain,Bahrain International Circuit,bahrain,,,5412,2002,26.031766,50.510539,Oscar Piastri,piastri,81,McLaren Mercedes,18,-1,0,13,DNF,Retired,False,No,1:40.691
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,1,1,25,50,1:21:14.894,Finished,True,No,1:32.188
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,15,2,19,50,+5.335,Finished,True,Yes,1:31.906
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,2,3,15,50,+20.728,Finished,True,No,1:32.240
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,George Russell,russell,63,Mercedes,3,4,12,50,+25.866,Finished,True,No,1:32.433
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Lewis Hamilton,hamilton,44,Mercedes,7,5,10,50,+31.065,Finished,True,No,1:32.941
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Carlos Sainz,sainz,55,Ferrari,4,6,8,50,+35.876,Finished,True,No,1:32.822
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Charles Leclerc,leclerc,16,Ferrari,12,7,6,50,+43.162,Finished,True,No,1:33.056
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Esteban Ocon,ocon,31,Alpine Renault,6,8,4,50,+52.832,Finished,True,No,1:33.222
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Pierre Gasly,gasly,10,Alpine Renault,9,9,2,50,+54.747,Finished,True,No,1:33.392
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,13,10,1,50,+64.826,Finished,True,No,1:33.374
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,16,11,0,50,+67.494,Finished,True,No,1:33.931
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,10,12,0,50,+70.588,Finished,True,No,1:33.780
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,11,13,0,50,+76.060,Finished,True,No,1:33.894
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,18,14,0,50,+77.478,Finished,True,No,1:33.609
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Oscar Piastri,piastri,81,McLaren Mercedes,8,15,0,50,+85.021,Finished,True,No,1:34.287
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Logan Sargeant,sargeant,2,Williams Mercedes,20,16,0,50,+86.293,Finished,True,No,1:34.469
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Lando Norris,norris,4,McLaren Mercedes,19,17,0,50,+86.445,Finished,True,No,1:34.122
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,14,18,0,49,+1 lap,Lapped,False,No,1:34.384
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Alexander Albon,albon,23,Williams Mercedes,17,-1,0,27,DNF,Retired,False,No,1:35.567
+2,2023-03-19,Saudi Arabia,Jeddah Corniche Circuit,jeddah,,,6175,2021,21.631053,39.105076,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,5,-1,0,16,DNF,Retired,False,No,1:35.140
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,25,58,2:32:28.371,Finished,True,No,1:20.342
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Lewis Hamilton,hamilton,44,Mercedes,3,2,18,58,+0.179,Finished,True,No,1:20.613
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,4,3,15,58,+0.769,Finished,True,No,1:20.476
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,6,4,12,58,+3.082,Finished,True,No,1:20.934
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,20,5,11,58,+3.320,Finished,True,Yes,1:20.235
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Lando Norris,norris,4,McLaren Mercedes,13,6,8,58,+3.701,Finished,True,No,1:21.173
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,10,7,6,58,+4.939,Finished,True,No,1:21.124
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Oscar Piastri,piastri,81,McLaren Mercedes,16,8,4,58,+5.382,Finished,True,No,1:21.335
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,17,9,2,58,+5.713,Finished,True,No,1:21.819
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,12,10,1,58,+6.052,Finished,True,No,1:21.789
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,19,11,0,58,+6.513,Finished,True,No,1:22.233
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Carlos Sainz,sainz,55,Ferrari,5,12,0,58,+6.594,Finished,True,No,1:20.467
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Pierre Gasly,gasly,10,Alpine Renault,9,13,0,56,DNF,Retired,False,No,1:20.995
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Esteban Ocon,ocon,31,Alpine Renault,11,14,0,56,DNF,Retired,False,No,1:21.203
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,15,15,0,56,DNF,Retired,False,No,1:21.183
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Logan Sargeant,sargeant,2,Williams Mercedes,18,16,0,56,DNF,Retired,False,No,1:21.456
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,14,17,0,52,DNF,Retired,False,No,1:21.685
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,George Russell,russell,63,Mercedes,2,-1,0,17,DNF,Retired,False,No,1:22.680
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Alexander Albon,albon,23,Williams Mercedes,8,-1,0,6,DNF,Retired,False,No,1:23.349
+3,2023-04-02,Australia,Albert Park Grand Prix Circuit,albert_park,,,5278,1953,-37.849757,144.968644,Charles Leclerc,leclerc,16,Ferrari,7,-1,0,0,DNF,Retired,False,No,No Fastest Lap
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,3,1,25,51,1:32:42.436,Finished,True,No,1:44.589
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,2,2,18,51,+2.137,Finished,True,No,1:44.232
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Charles Leclerc,leclerc,16,Ferrari,1,3,15,51,+21.217,Finished,True,No,1:44.561
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,6,4,12,51,+22.024,Finished,True,No,1:44.241
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Carlos Sainz,sainz,55,Ferrari,4,5,10,51,+45.491,Finished,True,No,1:45.175
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Lewis Hamilton,hamilton,44,Mercedes,5,6,8,51,+46.145,Finished,True,No,1:45.346
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,9,7,6,51,+51.617,Finished,True,No,1:45.627
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,George Russell,russell,63,Mercedes,11,8,5,51,+74.240,Finished,True,Yes,1:43.370
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Lando Norris,norris,4,McLaren Mercedes,7,9,2,51,+80.376,Finished,True,No,1:45.738
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,8,10,1,51,+83.862,Finished,True,No,1:45.727
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Oscar Piastri,piastri,81,McLaren Mercedes,10,11,0,51,+86.501,Finished,True,No,1:45.631
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Alexander Albon,albon,23,Williams Mercedes,12,12,0,51,+88.623,Finished,True,No,1:45.925
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,16,13,0,51,+89.729,Finished,True,No,1:45.850
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Pierre Gasly,gasly,10,Alpine Renault,17,14,0,51,+91.332,Finished,True,No,1:45.540
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Esteban Ocon,ocon,31,Alpine Renault,19,15,0,51,+97.794,Finished,True,No,1:45.908
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Logan Sargeant,sargeant,2,Williams Mercedes,14,16,0,51,+100.943,Finished,True,No,1:46.501
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,20,17,0,50,+1 lap,Lapped,False,No,1:46.731
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,13,18,0,50,+1 lap,Lapped,False,No,1:46.304
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,15,-1,0,36,DNF,Retired,False,No,1:47.553
+4,2023-04-30,Azerbaijan,Baku City Circuit,baku,,,6003,2016,40.372688,49.853247,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,18,-1,0,9,DNF,Retired,False,No,1:48.781
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,9,1,26,57,1:27:38.241,Finished,True,Yes,1:29.708
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,1,2,18,57,+5.384,Finished,True,No,1:30.560
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,2,3,15,57,+26.305,Finished,True,No,1:30.519
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,George Russell,russell,63,Mercedes,6,4,12,57,+33.229,Finished,True,No,1:31.015
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Carlos Sainz,sainz,55,Ferrari,3,5,10,57,+42.511,Finished,True,No,1:31.362
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Lewis Hamilton,hamilton,44,Mercedes,13,6,8,57,+51.249,Finished,True,No,1:30.669
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Charles Leclerc,leclerc,16,Ferrari,7,7,6,57,+52.988,Finished,True,No,1:31.434
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Pierre Gasly,gasly,10,Alpine Renault,5,8,4,57,+55.670,Finished,True,No,1:31.971
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Esteban Ocon,ocon,31,Alpine Renault,8,9,2,57,+58.123,Finished,True,No,1:31.143
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,4,10,1,57,+62.945,Finished,True,No,1:31.691
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,17,11,0,57,+64.309,Finished,True,No,1:31.038
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,18,12,0,57,+64.754,Finished,True,No,1:30.862
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,10,13,0,57,+71.637,Finished,True,No,1:31.838
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Alexander Albon,albon,23,Williams Mercedes,11,14,0,57,+72.861,Finished,True,No,1:31.852
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,12,15,0,57,+74.950,Finished,True,No,1:30.901
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,14,16,0,57,+78.440,Finished,True,No,1:31.736
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Lando Norris,norris,4,McLaren Mercedes,16,17,0,57,+87.717,Finished,True,No,1:32.401
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,15,18,0,57,+88.949,Finished,True,No,1:31.562
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Oscar Piastri,piastri,81,McLaren Mercedes,19,19,0,56,+1 lap,Lapped,False,No,1:32.006
+5,2023-05-07,Miami,Miami International Autodrome,miami,,,5412,2022,25.959092,-80.237371,Logan Sargeant,sargeant,2,Williams Mercedes,20,20,0,56,+1 lap,Lapped,False,No,1:32.384
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,25,78,1:48:51.980,Finished,True,No,1:16.604
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,2,2,18,78,+27.921,Finished,True,No,1:16.674
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Esteban Ocon,ocon,31,Alpine Renault,3,3,15,78,+36.990,Finished,True,No,1:16.528
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Lewis Hamilton,hamilton,44,Mercedes,5,4,13,78,+39.062,Finished,True,Yes,1:15.650
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,George Russell,russell,63,Mercedes,8,5,10,78,+56.284,Finished,True,No,1:16.798
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Charles Leclerc,leclerc,16,Ferrari,6,6,8,78,+61.890,Finished,True,No,1:15.773
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Pierre Gasly,gasly,10,Alpine Renault,7,7,6,78,+62.362,Finished,True,No,1:15.831
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Carlos Sainz,sainz,55,Ferrari,4,8,4,78,+63.391,Finished,True,No,1:16.449
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Lando Norris,norris,4,McLaren Mercedes,10,9,2,77,+1 lap,Lapped,False,No,1:17.844
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Oscar Piastri,piastri,81,McLaren Mercedes,11,10,1,77,+1 lap,Lapped,False,No,1:17.513
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,15,11,0,77,+1 lap,Lapped,False,No,1:17.824
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,12,12,0,77,+1 lap,Lapped,False,No,1:17.561
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,19,13,0,77,+1 lap,Lapped,False,No,1:16.926
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Alexander Albon,albon,23,Williams Mercedes,13,14,0,77,+1 lap,Lapped,False,No,1:16.672
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,9,15,0,76,+2 laps,Lapped,False,No,1:17.680
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,20,16,0,76,+2 laps,Lapped,False,No,1:16.269
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,18,17,0,76,+2 laps,Lapped,False,No,1:16.991
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Logan Sargeant,sargeant,2,Williams Mercedes,16,18,0,76,+2 laps,Lapped,False,No,1:17.302
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,17,19,0,70,DNF,Retired,False,No,1:18.351
+6,2023-05-28,Monaco,Circuit de Monaco,monaco,,,3337,1929,43.739404,7.427191,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,14,-1,0,53,DNF,Retired,False,No,1:17.769
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,26,66,1:27:57.940,Finished,True,Yes,1:16.330
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Lewis Hamilton,hamilton,44,Mercedes,4,2,18,66,+24.090,Finished,True,No,1:16.676
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,George Russell,russell,63,Mercedes,12,3,15,66,+32.389,Finished,True,No,1:17.875
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,11,4,12,66,+35.812,Finished,True,No,1:16.666
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Carlos Sainz,sainz,55,Ferrari,2,5,10,66,+45.698,Finished,True,No,1:18.403
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,5,6,8,66,+63.320,Finished,True,No,1:18.722
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,8,7,6,66,+64.127,Finished,True,No,1:18.083
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Esteban Ocon,ocon,31,Alpine Renault,6,8,4,66,+69.242,Finished,True,No,1:18.946
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,13,9,2,66,+71.878,Finished,True,No,1:18.753
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Pierre Gasly,gasly,10,Alpine Renault,10,10,1,66,+73.530,Finished,True,No,1:18.375
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Charles Leclerc,leclerc,16,Ferrari,19,11,0,66,+74.419,Finished,True,No,1:18.357
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,15,12,0,66,+75.416,Finished,True,No,1:18.904
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Oscar Piastri,piastri,81,McLaren Mercedes,9,13,0,65,+1 lap,Lapped,False,No,1:18.679
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,14,14,0,65,+1 lap,Lapped,False,No,1:18.594
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,7,15,0,65,+1 lap,Lapped,False,No,1:18.776
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Alexander Albon,albon,23,Williams Mercedes,18,16,0,65,+1 lap,Lapped,False,No,1:19.133
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Lando Norris,norris,4,McLaren Mercedes,3,17,0,65,+1 lap,Lapped,False,No,1:17.182
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,17,18,0,65,+1 lap,Lapped,False,No,1:18.069
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,16,19,0,65,+1 lap,Lapped,False,No,1:18.242
+7,2023-06-04,Spain,Circuit de Barcelona-Catalunya,catalunya,,,4655,1991,41.570034,2.261221,Logan Sargeant,sargeant,2,Williams Mercedes,20,20,0,65,+1 lap,Lapped,False,No,1:19.247
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,25,70,1:33:58.348,Finished,True,No,1:15.594
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,2,2,18,70,+9.570,Finished,True,No,1:15.779
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Lewis Hamilton,hamilton,44,Mercedes,3,3,15,70,+14.168,Finished,True,No,1:15.396
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Charles Leclerc,leclerc,16,Ferrari,10,4,12,70,+18.648,Finished,True,No,1:15.907
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Carlos Sainz,sainz,55,Ferrari,11,5,10,70,+21.540,Finished,True,No,1:15.911
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,12,6,9,70,+51.028,Finished,True,Yes,1:14.481
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Alexander Albon,albon,23,Williams Mercedes,9,7,6,70,+60.813,Finished,True,No,1:16.917
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Esteban Ocon,ocon,31,Alpine Renault,6,8,4,70,+61.692,Finished,True,No,1:16.782
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,16,9,2,70,+64.402,Finished,True,No,1:16.564
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,14,10,1,70,+64.432,Finished,True,No,1:16.625
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Oscar Piastri,piastri,81,McLaren Mercedes,8,11,0,70,+65.101,Finished,True,No,1:16.598
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Pierre Gasly,gasly,10,Alpine Renault,15,12,0,70,+65.249,Finished,True,No,1:16.425
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Lando Norris,norris,4,McLaren Mercedes,7,13,0,70,+68.363,Finished,True,No,1:16.374
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,19,14,0,70,+73.423,Finished,True,No,1:16.666
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,5,15,0,69,+1 lap,Lapped,False,No,1:17.232
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,20,16,0,69,+1 lap,Lapped,False,No,1:17.090
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,13,17,0,69,+1 lap,Lapped,False,No,1:16.126
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,17,18,0,69,+1 lap,Lapped,False,No,1:16.656
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,George Russell,russell,63,Mercedes,4,-1,0,53,DNF,Retired,False,No,1:17.097
+8,2023-06-18,Canada,Circuit Gilles Villeneuve,villeneuve,,,4361,1978,45.501816,-73.523246,Logan Sargeant,sargeant,2,Williams Mercedes,18,-1,0,6,DNF,Retired,False,No,1:18.437
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,26,71,1:25:33.607,Finished,True,Yes,1:07.012
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Charles Leclerc,leclerc,16,Ferrari,2,2,18,71,+5.155,Finished,True,No,1:08.820
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,15,3,15,71,+17.188,Finished,True,No,1:08.111
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Lando Norris,norris,4,McLaren Mercedes,4,4,12,71,+26.327,Finished,True,No,1:08.739
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,7,5,10,71,+30.317,Finished,True,No,1:09.108
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Carlos Sainz,sainz,55,Ferrari,3,6,8,71,+31.377,Finished,True,No,1:08.880
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,George Russell,russell,63,Mercedes,11,7,6,71,+48.403,Finished,True,No,1:09.283
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Lewis Hamilton,hamilton,44,Mercedes,5,8,4,71,+49.196,Finished,True,No,1:09.160
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,6,9,2,71,+59.043,Finished,True,No,1:08.463
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Pierre Gasly,gasly,10,Alpine Renault,9,10,1,71,+67.667,Finished,True,No,1:09.046
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Alexander Albon,albon,23,Williams Mercedes,10,11,0,71,+79.767,Finished,True,No,1:09.560
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,17,12,0,70,+1 lap,Lapped,False,No,1:09.786
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Logan Sargeant,sargeant,2,Williams Mercedes,18,13,0,70,+1 lap,Lapped,False,No,1:09.611
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Esteban Ocon,ocon,31,Alpine Renault,12,14,0,70,+1 lap,Lapped,False,No,1:09.797
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,14,15,0,70,+1 lap,Lapped,False,No,1:09.940
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Oscar Piastri,piastri,81,McLaren Mercedes,13,16,0,70,+1 lap,Lapped,False,No,1:09.862
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,20,17,0,70,+1 lap,Lapped,False,No,1:09.852
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,19,18,0,70,+1 lap,Lapped,False,No,1:10.176
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,16,19,0,70,+1 lap,Lapped,False,No,1:09.620
+9,2023-07-02,Austria,Red Bull Ring,red_bull_ring,,,4318,1969,47.220023,14.765119,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,8,-1,0,12,DNF,Retired,False,No,1:11.066
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,26,52,1:25:16.938,Finished,True,Yes,1:30.275
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Lando Norris,norris,4,McLaren Mercedes,2,2,18,52,+3.798,Finished,True,No,1:30.543
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Lewis Hamilton,hamilton,44,Mercedes,7,3,15,52,+6.783,Finished,True,No,1:30.545
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Oscar Piastri,piastri,81,McLaren Mercedes,3,4,12,52,+7.776,Finished,True,No,1:30.850
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,George Russell,russell,63,Mercedes,6,5,10,52,+11.206,Finished,True,No,1:31.124
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,15,6,8,52,+12.882,Finished,True,No,1:30.914
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,9,7,6,52,+17.193,Finished,True,No,1:31.338
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Alexander Albon,albon,23,Williams Mercedes,8,8,4,52,+17.878,Finished,True,No,1:31.273
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Charles Leclerc,leclerc,16,Ferrari,4,9,2,52,+18.689,Finished,True,No,1:31.255
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Carlos Sainz,sainz,55,Ferrari,5,10,1,52,+19.448,Finished,True,No,1:31.366
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Logan Sargeant,sargeant,2,Williams Mercedes,14,11,0,52,+23.632,Finished,True,No,1:31.699
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,20,12,0,52,+25.830,Finished,True,No,1:31.852
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,11,13,0,52,+26.663,Finished,True,No,1:31.776
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,12,14,0,52,+27.483,Finished,True,No,1:31.508
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,17,15,0,52,+29.820,Finished,True,No,1:31.769
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,16,16,0,52,+31.225,Finished,True,No,1:32.084
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Nyck De Vries,de_vries,21,AlphaTauri Honda RBPT,18,17,0,52,+33.128,Finished,True,No,1:32.353
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Pierre Gasly,gasly,10,Alpine Renault,10,18,0,46,DNF,Retired,False,No,1:31.539
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,19,-1,0,31,DNF,Retired,False,No,1:33.356
+10,2023-07-09,Great Britain,Silverstone Circuit,silverstone,,,5891,1948,52.07879,-1.015349,Esteban Ocon,ocon,31,Alpine Renault,13,-1,0,9,DNF,Retired,False,No,1:33.941
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,2,1,26,70,1:38:08.634,Finished,True,Yes,1:20.504
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Lando Norris,norris,4,McLaren Mercedes,3,2,18,70,+33.731,Finished,True,No,1:22.178
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,9,3,15,70,+37.603,Finished,True,No,1:22.295
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Lewis Hamilton,hamilton,44,Mercedes,1,4,12,70,+39.134,Finished,True,No,1:21.601
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Oscar Piastri,piastri,81,McLaren Mercedes,4,5,10,70,+62.572,Finished,True,No,1:22.736
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,George Russell,russell,63,Mercedes,18,6,8,70,+65.825,Finished,True,No,1:22.158
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Charles Leclerc,leclerc,16,Ferrari,6,7,6,70,+70.317,Finished,True,No,1:22.469
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Carlos Sainz,sainz,55,Ferrari,11,8,4,70,+71.073,Finished,True,No,1:22.584
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,8,9,2,70,+75.709,Finished,True,No,1:22.745
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,14,10,1,69,+1 lap,Lapped,False,No,1:23.425
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Alexander Albon,albon,23,Williams Mercedes,16,11,0,69,+1 lap,Lapped,False,No,1:24.051
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,7,12,0,69,+1 lap,Lapped,False,No,1:23.651
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Daniel Ricciardo,ricciardo,3,AlphaTauri Honda RBPT,13,13,0,69,+1 lap,Lapped,False,No,1:23.934
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,10,14,0,69,+1 lap,Lapped,False,No,1:23.573
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,17,15,0,69,+1 lap,Lapped,False,No,1:23.269
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,5,16,0,69,+1 lap,Lapped,False,No,1:23.743
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,19,17,0,69,+1 lap,Lapped,False,No,1:23.864
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Logan Sargeant,sargeant,2,Williams Mercedes,20,18,0,67,DNF,Retired,False,No,1:23.496
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Esteban Ocon,ocon,31,Alpine Renault,12,-1,0,2,DNF,Retired,False,No,No Fastest Lap
+11,2023-07-23,Hungary,Hungaroring,hungaroring,,,4381,1986,47.58026,19.245888,Pierre Gasly,gasly,10,Alpine Renault,15,-1,0,1,DNF,Retired,False,No,No Fastest Lap
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,6,1,25,44,1:22:30.450,Finished,True,No,1:48.922
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,2,2,18,44,+22.305,Finished,True,No,1:50.308
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Charles Leclerc,leclerc,16,Ferrari,1,3,15,44,+32.259,Finished,True,No,1:50.436
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Lewis Hamilton,hamilton,44,Mercedes,3,4,13,44,+49.671,Finished,True,Yes,1:47.305
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,9,5,10,44,+56.184,Finished,True,No,1:50.938
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,George Russell,russell,63,Mercedes,8,6,8,44,+63.101,Finished,True,No,1:50.603
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Lando Norris,norris,4,McLaren Mercedes,7,7,6,44,+73.719,Finished,True,No,1:51.682
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Esteban Ocon,ocon,31,Alpine Renault,14,8,4,44,+74.719,Finished,True,No,1:50.439
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,10,9,2,44,+79.340,Finished,True,No,1:51.297
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,11,10,1,44,+80.221,Finished,True,No,1:51.394
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Pierre Gasly,gasly,10,Alpine Renault,12,11,0,44,+83.084,Finished,True,No,1:50.911
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,13,12,0,44,+85.191,Finished,True,No,1:50.515
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,17,13,0,44,+95.441,Finished,True,No,1:50.188
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Alexander Albon,albon,23,Williams Mercedes,15,14,0,44,+96.184,Finished,True,No,1:49.841
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,16,15,0,44,+101.754,Finished,True,No,1:50.993
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Daniel Ricciardo,ricciardo,3,AlphaTauri Honda RBPT,19,16,0,44,+103.071,Finished,True,No,1:50.994
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Logan Sargeant,sargeant,2,Williams Mercedes,18,17,0,44,+104.476,Finished,True,No,1:50.486
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,20,18,0,44,+110.450,Finished,True,No,1:49.907
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Carlos Sainz,sainz,55,Ferrari,4,-1,0,23,DNF,Retired,False,No,1:53.138
+12,2023-07-30,Belgium,Circuit de Spa-Francorchamps,spa,,,7004,1925,50.444251,5.96502,Oscar Piastri,piastri,81,McLaren Mercedes,5,-1,0,0,DNF,Retired,False,No,No Fastest Lap
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,25,72,2:24:04.411,Finished,True,No,1:13.889
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,5,2,19,72,+3.744,Finished,True,Yes,1:13.837
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Pierre Gasly,gasly,10,Alpine Renault,12,3,15,72,+7.058,Finished,True,No,1:14.441
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,7,4,12,72,+10.068,Finished,True,No,1:14.231
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Carlos Sainz,sainz,55,Ferrari,6,5,10,72,+12.541,Finished,True,No,1:14.934
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Lewis Hamilton,hamilton,44,Mercedes,13,6,8,72,+13.209,Finished,True,No,1:13.904
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Lando Norris,norris,4,McLaren Mercedes,2,7,6,72,+13.232,Finished,True,No,1:14.390
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Alexander Albon,albon,23,Williams Mercedes,4,8,4,72,+15.155,Finished,True,No,1:14.468
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Oscar Piastri,piastri,81,McLaren Mercedes,8,9,2,72,+16.580,Finished,True,No,1:14.299
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Esteban Ocon,ocon,31,Alpine Renault,16,10,1,72,+18.346,Finished,True,No,1:14.570
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,11,11,0,72,+20.087,Finished,True,No,1:15.171
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,14,12,0,72,+20.840,Finished,True,No,1:14.472
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Liam Lawson,lawson,40,AlphaTauri Honda RBPT,19,13,0,72,+26.147,Finished,True,No,1:14.820
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,18,14,0,72,+27.388,Finished,True,No,1:14.698
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,17,15,0,72,+29.893,Finished,True,No,1:16.253
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,20,16,0,72,+31.410,Finished,True,No,1:15.489
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,George Russell,russell,63,Mercedes,3,17,0,72,+55.754,Finished,True,No,1:15.124
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,15,-1,0,62,DNF,Accident,False,No,1:15.417
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Charles Leclerc,leclerc,16,Ferrari,9,-1,0,41,DNF,Undertray,False,No,1:17.277
+13,2023-08-27,Netherlands,Circuit Park Zandvoort,zandvoort,,,4259,1948,52.388408,4.540491,Logan Sargeant,sargeant,2,Williams Mercedes,10,-1,0,14,DNF,Accident,False,No,1:17.399
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,2,1,25,51,1:13:41.143,Finished,True,No,1:25.240
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,5,2,18,51,+6.064,Finished,True,No,1:25.522
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Carlos Sainz,sainz,55,Ferrari,1,3,15,51,+11.193,Finished,True,No,1:25.501
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Charles Leclerc,leclerc,16,Ferrari,3,4,12,51,+11.377,Finished,True,No,1:25.580
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,George Russell,russell,63,Mercedes,4,5,10,51,+23.028,Finished,True,No,1:25.847
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Lewis Hamilton,hamilton,44,Mercedes,8,6,8,51,+42.679,Finished,True,No,1:25.582
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Alexander Albon,albon,23,Williams Mercedes,6,7,6,51,+45.106,Finished,True,No,1:26.389
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Lando Norris,norris,4,McLaren Mercedes,9,8,4,51,+45.449,Finished,True,No,1:26.144
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,10,9,2,51,+46.294,Finished,True,No,1:26.105
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,14,10,1,51,+64.056,Finished,True,No,1:25.988
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Liam Lawson,lawson,40,AlphaTauri Honda RBPT,12,11,0,51,+70.638,Finished,True,No,1:25.842
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Oscar Piastri,piastri,81,McLaren Mercedes,7,12,0,51,+73.074,Finished,True,Yes,1:25.072
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Logan Sargeant,sargeant,2,Williams Mercedes,15,13,0,51,+78.557,Finished,True,No,1:26.840
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,16,14,0,51,+80.164,Finished,True,No,1:25.983
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Pierre Gasly,gasly,10,Alpine Renault,17,15,0,51,+82.510,Finished,True,No,1:25.758
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,20,16,0,51,+87.266,Finished,True,No,1:26.617
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,13,17,0,50,+1 lap,Lapped,False,No,1:25.894
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,19,18,0,50,+1 lap,Lapped,False,No,1:26.278
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Esteban Ocon,ocon,31,Alpine Renault,18,-1,0,39,DNF,Retired,False,No,1:26.963
+14,2023-09-03,Italy,Autodromo Nazionale di Monza,monza,,,5793,1922,45.618975,9.281223,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,11,-1,0,0,DNS,Did not start,False,No,No Fastest Lap
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Carlos Sainz,sainz,55,Ferrari,1,1,25,62,1:46:37.418,Finished,True,No,1:37.666
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Lando Norris,norris,4,McLaren Mercedes,4,2,18,62,+0.812,Finished,True,No,1:38.046
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Lewis Hamilton,hamilton,44,Mercedes,5,3,16,62,+1.269,Finished,True,Yes,1:35.867
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Charles Leclerc,leclerc,16,Ferrari,3,4,12,62,+21.177,Finished,True,No,1:38.275
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,11,5,10,62,+21.441,Finished,True,No,1:36.575
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Pierre Gasly,gasly,10,Alpine Renault,12,6,8,62,+38.441,Finished,True,No,1:38.277
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Oscar Piastri,piastri,81,McLaren Mercedes,17,7,6,62,+41.479,Finished,True,No,1:38.492
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,13,8,4,62,+54.534,Finished,True,No,1:37.108
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Liam Lawson,lawson,40,AlphaTauri Honda RBPT,10,9,2,62,+65.918,Finished,True,No,1:39.028
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,6,10,1,62,+72.116,Finished,True,No,1:38.107
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Alexander Albon,albon,23,Williams Mercedes,14,11,0,62,+73.417,Finished,True,No,1:37.342
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,19,12,0,62,+83.649,Finished,True,No,1:39.316
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,9,13,0,62,+85.201,Finished,True,No,1:39.923
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Logan Sargeant,sargeant,2,Williams Mercedes,18,14,0,62,+86.889,Finished,True,No,1:38.531
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,7,15,0,62,+87.603,Finished,True,No,1:36.456
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,George Russell,russell,63,Mercedes,2,16,0,61,DNF,Retired,False,No,1:36.273
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,16,-1,0,51,DNF,Retired,False,No,1:38.075
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Esteban Ocon,ocon,31,Alpine Renault,8,-1,0,42,DNF,Retired,False,No,1:39.930
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,15,-1,0,0,DNF,Retired,False,No,No Fastest Lap
+15,2023-09-17,Singapore,Marina Bay Street Circuit,marina_bay,,,4928,2008,1.291728,103.864144,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,20,-1,0,0,DNS,Withdrew,False,No,No Fastest Lap
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,26,53,1:30:58.421,Finished,True,Yes,1:34.183
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Lando Norris,norris,4,McLaren Mercedes,3,2,18,53,+19.387,Finished,True,No,1:35.247
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Oscar Piastri,piastri,81,McLaren Mercedes,2,3,15,53,+36.494,Finished,True,No,1:36.328
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Charles Leclerc,leclerc,16,Ferrari,4,4,12,53,+43.998,Finished,True,No,1:36.362
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Lewis Hamilton,hamilton,44,Mercedes,7,5,10,53,+49.376,Finished,True,No,1:35.611
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Carlos Sainz,sainz,55,Ferrari,6,6,8,53,+50.221,Finished,True,No,1:36.187
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,George Russell,russell,63,Mercedes,8,7,6,53,+57.659,Finished,True,No,1:37.653
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,10,8,4,53,+74.725,Finished,True,No,1:37.203
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Esteban Ocon,ocon,31,Alpine Renault,14,9,2,53,+79.678,Finished,True,No,1:37.398
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Pierre Gasly,gasly,10,Alpine Renault,12,10,1,53,+83.155,Finished,True,No,1:36.371
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Liam Lawson,lawson,40,AlphaTauri Honda RBPT,11,11,0,52,+1 lap,Lapped,False,No,1:38.267
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,9,12,0,52,+1 lap,Lapped,False,No,1:37.768
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,19,13,0,52,+1 lap,Lapped,False,No,1:37.791
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,18,14,0,52,+1 lap,Lapped,False,No,1:37.250
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,15,15,0,52,+1 lap,Lapped,False,No,1:37.842
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Alexander Albon,albon,23,Williams Mercedes,13,-1,0,26,DNF,Retired,False,No,1:39.185
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Logan Sargeant,sargeant,2,Williams Mercedes,20,-1,0,22,DNF,Retired,False,No,1:38.848
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,17,-1,0,20,DNF,Retired,False,No,1:39.050
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,5,-1,0,15,DNF,Retired,False,No,1:39.704
+16,2023-09-24,Japan,Suzuka Circuit,suzuka,,,5807,1962,34.843344,136.540283,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,16,-1,0,7,DNF,Retired,False,No,2:02.755
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,26,57,1:27:39.168,Finished,True,Yes,1:24.319
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Oscar Piastri,piastri,81,McLaren Mercedes,6,2,18,57,+4.833,Finished,True,No,1:24.921
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Lando Norris,norris,4,McLaren Mercedes,10,3,15,57,+5.969,Finished,True,No,1:24.842
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,George Russell,russell,63,Mercedes,2,4,12,57,+34.119,Finished,True,No,1:25.770
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Charles Leclerc,leclerc,16,Ferrari,5,5,10,57,+38.976,Finished,True,No,1:24.992
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,4,6,8,57,+49.032,Finished,True,No,1:26.045
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Esteban Ocon,ocon,31,Alpine Renault,8,7,6,57,+62.390,Finished,True,No,1:26.450
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,9,8,4,57,+66.563,Finished,True,No,1:26.652
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,19,9,2,57,+76.127,Finished,True,No,1:26.323
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,20,10,1,57,+80.181,Finished,True,No,1:26.220
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,16,11,0,57,+81.652,Finished,True,No,1:26.352
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Pierre Gasly,gasly,10,Alpine Renault,7,12,0,57,+82.300,Finished,True,No,1:26.310
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Alexander Albon,albon,23,Williams Mercedes,13,13,0,57,+91.014,Finished,True,No,1:26.666
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,18,14,0,56,+1 lap,Lapped,False,No,1:27.067
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,11,15,0,56,+1 lap,Lapped,False,No,1:27.174
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,14,16,0,56,+1 lap,Lapped,False,No,1:26.499
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Liam Lawson,lawson,40,AlphaTauri Honda RBPT,17,17,0,56,+1 lap,Lapped,False,No,1:27.113
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Logan Sargeant,sargeant,2,Williams Mercedes,15,-1,0,40,DNF,Retired,False,No,1:27.983
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Lewis Hamilton,hamilton,44,Mercedes,3,-1,0,0,DNF,Retired,False,No,No Fastest Lap
+17,2023-10-08,Qatar,Losail International Circuit,losail,,,5380,2004,25.489077,51.449681,Carlos Sainz,sainz,55,Ferrari,12,-1,0,0,DNS,Did not start,False,No,No Fastest Lap
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,6,1,25,56,1:35:21.362,Finished,True,No,1:40.028
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Lewis Hamilton,hamilton,44,Mercedes,3,-1,0,56,+2.225,Disqualified,False,No,1:39.582
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Lando Norris,norris,4,McLaren Mercedes,2,2,18,56,+10.730,Finished,True,No,1:39.985
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Carlos Sainz,sainz,55,Ferrari,4,3,15,56,+15.134,Finished,True,No,1:40.034
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,9,4,12,56,+18.460,Finished,True,No,1:39.737
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Charles Leclerc,leclerc,16,Ferrari,1,-1,0,56,+24.662,Disqualified,False,No,1:41.025
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,George Russell,russell,63,Mercedes,5,5,10,56,+24.999,Finished,True,No,1:39.393
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Pierre Gasly,gasly,10,Alpine Renault,7,6,8,56,+47.996,Finished,True,No,1:40.412
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,20,7,6,56,+48.696,Finished,True,No,1:39.908
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,11,8,5,56,+74.385,Finished,True,Yes,1:38.139
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Alexander Albon,albon,23,Williams Mercedes,15,9,2,56,+86.714,Finished,True,No,1:41.371
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Logan Sargeant,sargeant,2,Williams Mercedes,16,10,1,56,+87.998,Finished,True,No,1:41.238
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,18,11,0,56,+89.904,Finished,True,No,1:40.925
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,13,12,0,56,+98.601,Finished,True,No,1:41.972
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,12,13,0,55,+1 lap,Lapped,False,No,1:41.879
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,17,14,0,55,+1 lap,Lapped,False,No,1:41.506
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Daniel Ricciardo,ricciardo,3,AlphaTauri Honda RBPT,14,15,0,55,+1 lap,Lapped,False,No,1:39.366
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,19,-1,0,49,DNF,Retired,False,No,1:39.954
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Oscar Piastri,piastri,81,McLaren Mercedes,10,-1,0,10,DNF,Retired,False,No,1:42.705
+18,2023-10-22,United States,Circuit of the Americas,americas,,,5514,2012,30.13176,-97.639651,Esteban Ocon,ocon,31,Alpine Renault,8,-1,0,6,DNF,Retired,False,No,1:44.789
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,3,1,25,71,2:02:30.814,Finished,True,No,1:21.644
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Lewis Hamilton,hamilton,44,Mercedes,6,2,19,71,+13.875,Finished,True,Yes,1:21.334
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Charles Leclerc,leclerc,16,Ferrari,1,3,15,71,+23.124,Finished,True,No,1:22.332
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Carlos Sainz,sainz,55,Ferrari,2,4,12,71,+27.154,Finished,True,No,1:22.539
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Lando Norris,norris,4,McLaren Mercedes,17,5,10,71,+33.266,Finished,True,No,1:21.944
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,George Russell,russell,63,Mercedes,8,6,8,71,+41.020,Finished,True,No,1:22.780
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Daniel Ricciardo,ricciardo,3,AlphaTauri Honda RBPT,4,7,6,71,+41.570,Finished,True,No,1:22.679
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Oscar Piastri,piastri,81,McLaren Mercedes,7,8,4,71,+43.104,Finished,True,No,1:22.760
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Alexander Albon,albon,23,Williams Mercedes,14,9,2,71,+48.573,Finished,True,No,1:22.773
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Esteban Ocon,ocon,31,Alpine Renault,15,10,1,71,+62.879,Finished,True,No,1:22.976
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Pierre Gasly,gasly,10,Alpine Renault,11,11,0,71,+66.208,Finished,True,No,1:23.230
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,18,12,0,71,+78.982,Finished,True,No,1:22.501
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,12,13,0,71,+80.309,Finished,True,No,1:23.222
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,10,14,0,71,+81.676,Finished,True,No,1:23.567
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,9,15,0,71,+85.597,Finished,True,No,1:23.166
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Logan Sargeant,sargeant,2,Williams Mercedes,19,16,0,70,DNF,Retired,False,No,1:23.003
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,20,17,0,66,DNF,Collision damage,False,No,1:23.257
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,13,-1,0,47,DNF,Withdrew,False,No,1:23.531
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,16,-1,0,31,DNF,Accident,False,No,1:23.146
+19,2023-10-29,Mexico,Autódromo Hermanos Rodríguez,rodriguez,,,4304,1962,19.406226,-99.094338,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,5,-1,0,1,DNF,Collision damage,False,No,No Fastest Lap
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,25,71,1:56:48.894,Finished,True,No,1:13.422
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Lando Norris,norris,4,McLaren Mercedes,6,2,19,71,+8.227,Finished,True,Yes,1:12.486
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,4,3,15,71,+34.155,Finished,True,No,1:14.442
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,9,4,12,71,+34.208,Finished,True,No,1:14.124
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,3,5,10,71,+40.845,Finished,True,No,1:14.007
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Carlos Sainz,sainz,55,Ferrari,7,6,8,71,+50.188,Finished,True,No,1:14.406
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Pierre Gasly,gasly,10,Alpine Renault,15,7,6,71,+56.093,Finished,True,No,1:14.521
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Lewis Hamilton,hamilton,44,Mercedes,5,8,4,71,+62.859,Finished,True,No,1:14.739
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,16,9,2,71,+69.880,Finished,True,No,1:14.231
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Esteban Ocon,ocon,31,Alpine Renault,14,10,1,70,+1 lap,Lapped,False,No,1:14.206
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Logan Sargeant,sargeant,2,Williams Mercedes,19,11,0,70,+1 lap,Lapped,False,No,1:15.738
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,11,12,0,70,+1 lap,Lapped,False,No,1:15.036
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Daniel Ricciardo,ricciardo,3,AlphaTauri Honda RBPT,17,13,0,70,+1 lap,Lapped,False,No,1:13.866
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Oscar Piastri,piastri,81,McLaren Mercedes,10,14,0,69,+2 laps,Lapped,False,No,1:14.310
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,George Russell,russell,63,Mercedes,8,-1,0,57,DNF,Retired,False,No,1:14.934
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,18,-1,0,39,DNF,Retired,False,No,1:15.731
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,20,-1,0,22,DNF,Retired,False,No,1:16.232
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,12,-1,0,0,DNF,Retired,False,No,No Fastest Lap
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Alexander Albon,albon,23,Williams Mercedes,13,-1,0,0,DNF,Retired,False,No,No Fastest Lap
+20,2023-11-05,Brazil,Autódromo José Carlos Pace,interlagos,,,4309,1940,-23.703744,-46.699905,Charles Leclerc,leclerc,16,Ferrari,2,-1,0,0,DNS,Did not start,False,No,No Fastest Lap
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,2,1,25,50,1:29:08.289,Finished,True,No,1:35.614
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Charles Leclerc,leclerc,16,Ferrari,1,2,18,50,+2.070,Finished,True,No,1:35.669
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,11,3,15,50,+2.241,Finished,True,No,1:35.939
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Esteban Ocon,ocon,31,Alpine Renault,16,4,12,50,+18.665,Finished,True,No,1:36.637
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,19,5,10,50,+20.067,Finished,True,No,1:36.584
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Carlos Sainz,sainz,55,Ferrari,12,6,8,50,+20.834,Finished,True,No,1:35.984
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Lewis Hamilton,hamilton,44,Mercedes,10,7,6,50,+21.755,Finished,True,No,1:35.716
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,George Russell,russell,63,Mercedes,3,8,4,50,+23.091,Finished,True,No,1:36.071
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,9,9,2,50,+25.964,Finished,True,No,1:36.559
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Oscar Piastri,piastri,81,McLaren Mercedes,18,10,2,50,+29.496,Finished,True,Yes,1:35.490
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Pierre Gasly,gasly,10,Alpine Renault,4,11,0,50,+34.270,Finished,True,No,1:36.913
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Alexander Albon,albon,23,Williams Mercedes,5,12,0,50,+43.398,Finished,True,No,1:37.357
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,8,13,0,50,+44.825,Finished,True,No,1:37.455
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Daniel Ricciardo,ricciardo,3,AlphaTauri Honda RBPT,14,14,0,50,+48.525,Finished,True,No,1:37.108
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,17,15,0,50,+50.162,Finished,True,No,1:37.375
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Logan Sargeant,sargeant,2,Williams Mercedes,6,16,0,50,+50.882,Finished,True,No,1:37.740
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,7,17,0,50,+85.350,Finished,True,No,1:37.562
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,20,18,0,46,DNF,Retired,False,No,1:37.587
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,13,19,0,45,DNF,Retired,False,No,1:37.565
+21,2023-11-19,Las Vegas,Las Vegas Strip Street Circuit,vegas,,,6201,2023,36.109904,-115.161202,Lando Norris,norris,4,McLaren Mercedes,15,-1,0,2,DNF,Retired,False,No,1:59.327
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Max Verstappen,max_verstappen,1,Red Bull Racing Honda RBPT,1,1,26,58,1:27:02.624,Finished,True,Yes,1:26.993
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Charles Leclerc,leclerc,16,Ferrari,2,2,18,58,+17.993,Finished,True,No,1:28.199
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,George Russell,russell,63,Mercedes,4,3,15,58,+20.328,Finished,True,No,1:28.187
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Sergio Perez,perez,11,Red Bull Racing Honda RBPT,9,4,12,58,+21.453,Finished,True,No,1:27.493
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Lando Norris,norris,4,McLaren Mercedes,5,5,10,58,+24.284,Finished,True,No,1:28.164
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Oscar Piastri,piastri,81,McLaren Mercedes,3,6,8,58,+31.487,Finished,True,No,1:28.138
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Fernando Alonso,alonso,14,Aston Martin Aramco Mercedes,7,7,6,58,+39.512,Finished,True,No,1:28.256
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Yuki Tsunoda,tsunoda,22,AlphaTauri Honda RBPT,6,8,4,58,+43.088,Finished,True,No,1:29.256
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Lewis Hamilton,hamilton,44,Mercedes,11,9,2,58,+44.424,Finished,True,No,1:28.372
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Lance Stroll,stroll,18,Aston Martin Aramco Mercedes,13,10,1,58,+55.632,Finished,True,No,1:28.050
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Daniel Ricciardo,ricciardo,3,AlphaTauri Honda RBPT,15,11,0,58,+56.229,Finished,True,No,1:28.571
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Esteban Ocon,ocon,31,Alpine Renault,12,12,0,58,+66.373,Finished,True,No,1:30.033
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Pierre Gasly,gasly,10,Alpine Renault,10,13,0,58,+70.360,Finished,True,No,1:29.016
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Alexander Albon,albon,23,Williams Mercedes,14,14,0,58,+73.184,Finished,True,No,1:27.845
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Nico Hulkenberg,hulkenberg,27,Haas Ferrari,8,15,0,58,+83.696,Finished,True,No,1:29.217
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Logan Sargeant,sargeant,2,Williams Mercedes,20,16,0,58,+87.791,Finished,True,No,1:28.580
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Guanyu Zhou,zhou,24,Alfa Romeo Ferrari,19,17,0,58,+89.422,Finished,True,No,1:28.746
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Carlos Sainz,sainz,55,Ferrari,16,18,0,57,DNF,Retired,False,No,1:29.452
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Valtteri Bottas,bottas,77,Alfa Romeo Ferrari,18,19,0,57,+1 lap,Lapped,False,No,1:29.863
+22,2023-11-26,Abu Dhabi,Yas Marina Circuit,yas_marina,,,5281,2009,24.46997,54.605463,Kevin Magnussen,kevin_magnussen,20,Haas Ferrari,17,20,0,57,+1 lap,Lapped,False,No,1:29.934
